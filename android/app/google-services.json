@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "290731698727",
+    "project_id": "fittrack-mikat",
+    "storage_bucket": "fittrack-mikat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:290731698727:android:d588aeee64c9f2980fbc02",
+        "android_client_info": {
+          "package_name": "com.example.fittrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtRA2__Ov9UUgOIg4c2bdFwSxctJOqCJY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
